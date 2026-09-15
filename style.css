@@ -461,10 +461,16 @@ p {
   color: var(--text-secondary);
   margin-bottom: 20px;
   font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-.contact-info strong {
-  color: var(--text-main);
+.contact-info svg {
+  width: 24px;
+  height: 24px;
+  color: var(--accent-primary);
+  flex-shrink: 0;
 }
 
 .contact-info a {
