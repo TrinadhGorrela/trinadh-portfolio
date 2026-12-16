@@ -1,6 +1,6 @@
 # Trinadh Gorrela's Portfolio
 
-Welcome to my personal portfolio website! This project showcases my skills, projects, and experience as a frontend developer.
+Welcome to my personal portfolio website! This project showcases my skills, projects, and experience as a Java Full Stack Developer.
 
 ##  Live Demo
 Check out the live website here: [https://trinadh-portfolio-pi.vercel.app/](https://trinadh-portfolio-pi.vercel.app/)

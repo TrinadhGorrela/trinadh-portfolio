@@ -8,4 +8,4 @@ function typeEffect() {
     setTimeout(typeEffect, speed);
   }
 }
-window.onload = typeEffect;
+document.addEventListener("DOMContentLoaded", typeEffect);
