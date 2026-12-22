@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Trinadh Gorrela — Java Full Stack Developer. Spring Boot, React, MySQL. Portfolio of projects, skills, and certifications."
+      content="Siva Satya Trinadh Gorrela — Java Full Stack Developer. Spring Boot, React, MySQL. Portfolio of projects, skills, and certifications."
     />
     <meta
       property="og:title"
@@ -19,7 +19,7 @@
       property="og:image"
       content="https://trinadh-portfolio-pi.vercel.app/Profile.jpg"
     />
-    <title>Trinadh Gorrela | Java Full Stack Developer</title>
+    <title>Siva Satya Trinadh Gorrela | Java Full Stack Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,7 +33,18 @@
     <nav id="navbar">
       <div class="nav-container">
         <a href="#home" class="logo">Siva Satya Trinadh Gorrela</a>
-        <ul>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul id="nav-menu">
           <li><a href="#about">About</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -48,18 +59,28 @@
     <section id="home">
       <div id="heading">
         <div>
-          <h1>
-            Hello, I'm <br /><span id="typingText"></span
-            ><span id="cursor">|</span>
+          <h1 aria-label="Hello, I'm Siva Satya Trinadh Gorrela">
+            Hello, I'm <br /><span id="typingText"
+              >Siva Satya Trinadh Gorrela</span
+            ><span id="cursor" aria-hidden="true">|</span>
           </h1>
           <p class="tagline">
             Java Full Stack Developer — built, secured, and deployed end-to-end.
           </p>
           <p class="tech-stack">Java • Spring Boot • React • MySQL</p>
+          <div class="hero-actions">
+            <a
+              href="Trinadh_Gorrela_Resume.pdf"
+              class="resume-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Resume</a
+            >
+          </div>
         </div>
         <img
           src="Profile.jpg"
-          alt="Trinadh Gorrela Profile"
+          alt="Siva Satya Trinadh Gorrela Profile"
           decoding="async"
           style="object-position: center top"
         />
@@ -246,6 +267,12 @@
             target="_blank"
             rel="noopener noreferrer"
             >GitHub</a
+          >
+          <a
+            href="https://sudoku-one-steel.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Live Demo</a
           >
         </div>
       </div>
