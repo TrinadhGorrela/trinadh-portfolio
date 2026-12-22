@@ -1,28 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const typingEl = document.getElementById("typingText");
-  if (typingEl) {
-    const fullName = typingEl.textContent.trim() || "Siva Satya Trinadh Gorrela";
-    const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    if (!prefersReducedMotion) {
-      const speed = 55;
-      let index = 0;
-      typingEl.textContent = "";
-
-      function typeEffect() {
-        if (index < fullName.length) {
-          typingEl.textContent += fullName.charAt(index);
-          index++;
-          setTimeout(typeEffect, speed);
-        }
-      }
-
-      typeEffect();
-    }
-  }
-
   const menuToggle = document.querySelector(".menu-toggle");
   const navMenu = document.getElementById("nav-menu");
 
@@ -58,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 768 && navMenu.classList.contains("open")) {
+      if (window.innerWidth > 1100 && navMenu.classList.contains("open")) {
         closeMenu();
       }
     });
